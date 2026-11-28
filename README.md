@@ -30,7 +30,7 @@ Creator & maintainer of **[Hỗ Trợ Giải Pháp Số (Hotroso)](https://githu
 - **[captcha-onnx](https://github.com/hotroso/captcha-onnx)** — Lightweight Python Captcha OCR via ONNX Runtime (`pip install captcha-onnx`, bundled 1.7 MB CRNN-CTC model).
 - **[document-to-markdown](https://github.com/hotroso/document-to-markdown)** — 100% local converter from PDF, Office, Email, HTML & images to AI/RAG-ready Markdown with PaddleOCR.
 - **[photovault](https://github.com/hotroso/photovault)** — Lightweight Nextcloud-compatible self-hosted photo & video backup server in Go with SHA-256 integrity.
-- **Browser & Mobile Apps**: [Hotroso DevTools](https://hotroso.github.io) · [MD Helper (`@hotromd`)](https://github.com/hotromd) · [Âm Lịch Việt Nam (`@amlichvietnam`)](https://github.com/amlichvietnam) · [Hỗ Trợ Bản Đồ (`@hotrobando`)](https://github.com/hotrobando) · [Yêu Lịch Sử (`@yeulichsu`)](https://github.com/yeulichsu) · [Coplay Game (`@coplay-game`)](https://github.com/coplay-game)
+- **Browser & Mobile Apps**: [Hotroso DevTools](https://hotroso.github.io) · [MD Helper (`@mdhelper`)](https://github.com/mdhelper) · [Âm Lịch Việt Nam (`@amlichvietnam`)](https://github.com/amlichvietnam) · [Hỗ Trợ Bản Đồ (`@hotrobando`)](https://github.com/hotrobando) · [Yêu Lịch Sử (`@yeulichsu`)](https://github.com/yeulichsu) · [Coplay Game (`@coplay-game`)](https://github.com/coplay-game)
 
 ---
 
