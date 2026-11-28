@@ -2,7 +2,7 @@
 
 # Hi, I'm Sac (`sinhsac`) 👋
 
-**Software engineer building local-first open-source tools, lightweight AI/OCR libraries, and practical web, desktop & mobile apps.**
+**Full-Stack Engineer specializing in Java Backend — building reliable backend systems, practical web/mobile/desktop apps, and local-first open-source tools.**
 
 [![Docs Portal](https://img.shields.io/badge/Docs_Portal-sinhsac.github.io-2563EB?style=flat-square&logo=githubpages&logoColor=white)](https://sinhsac.github.io/)
 [![Hotroso Ecosystem](https://img.shields.io/badge/Ecosystem-Hotroso-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://hotroso.github.io)
@@ -13,13 +13,51 @@
 
 ---
 
-## Documentation Hub
+## About Me
 
-Browse interactive user guides, CLI references, and all public repositories on **[sinhsac.github.io](https://sinhsac.github.io/)**.
+- **Backend Core (Java / Spring Boot):** Architecting production backend services, data reconciliation & integration workflows, multi-datasource SQL/NoSQL systems, and automated schema migrations.
+- **Full-Stack Delivery:** Taking products end-to-end across **TypeScript / Vue / Nuxt**, **Kotlin (Android)**, **Python**, **Go**, **Rust**, and **C# (.NET)**.
+- **Open-Source Documentation Hub:** Browse interactive guides, CLI references, and all public repositories at **[sinhsac.github.io](https://sinhsac.github.io/)**.
 
-## Featured Projects
+---
 
-### Desktop, Mobile, Self-Hosted & Automation
+## Tech Stack
+
+**Core Backend (Primary)**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/JPA%20%2F%20Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![Liquibase](https://img.shields.io/badge/Liquibase-2962FF?style=flat-square&logo=liquibase&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch%20%2F%20Solr-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+
+**Full-Stack, Systems & Mobile**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vue / Nuxt](https://img.shields.io/badge/Vue%20%2F%20Nuxt-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+
+**Infrastructure & AI/OCR**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes%20%2F%20k3s-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)
+
+---
+
+## Featured Open-Source Projects
+
+### Flagship Apps & Tools (Dedicated Guides on `sinhsac.github.io`)
 
 | Project | Description | Guide | Stack |
 | --- | --- | :---: | --- |
@@ -32,27 +70,19 @@ Browse interactive user guides, CLI references, and all public repositories on *
 | **[document-to-markdown](https://github.com/sinhsac/document-to-markdown)** | Local zero-config converter from PDF, images & Excel to AI/RAG-ready Markdown with PaddleOCR & PP-StructureV3. | [Docs](https://sinhsac.github.io/document-to-markdown/) | Python · OCR |
 | **[my-cam-control](https://github.com/sinhsac/my-cam-control)** | EZVIZ & RTSP IP camera LAN discovery, MySQL action queue, and FFmpeg H.264/H.265 timelapse worker. | [Docs](https://sinhsac.github.io/my-cam-control/) | Python · FFmpeg |
 
-### AI, OCR & Open-Source Ecosystem ([Hotroso](https://github.com/hotroso))
+### Public Java & Spring Boot References
 
-Creator & maintainer of **[Hỗ Trợ Giải Pháp Số (Hotroso)](https://github.com/hotroso)** and its sibling web apps:
+- **[spring-multi-datasource-embedded-database](https://sinhsac.github.io/guide.html?repo=spring-multi-datasource-embedded-database)** — Multi-datasource Spring Data JPA + Hibernate + HikariCP (Derby, H2, HSQLDB, SQLite).
+- **[spring-boot-unit-test](https://sinhsac.github.io/guide.html?repo=spring-boot-unit-test)** — Spring Boot REST API unit & `MockMvc` testing reference with Gradle and JUnit.
+- **[foo-support-sql](https://sinhsac.github.io/guide.html?repo=foo-support-sql)** — Gradle + Liquibase multi-environment MySQL schema migration project.
+- **[foo-groovy-solr](https://sinhsac.github.io/guide.html?repo=foo-groovy-solr)** — Spring Boot + Groovy starter with embedded Apache Solr 8.
+
+### Open-Source Ecosystem ([Hotroso](https://github.com/hotroso))
+
+Creator & maintainer of **[Hỗ Trợ Giải Pháp Số (Hotroso)](https://github.com/hotroso)** and sibling client-side web apps:
 
 - **[captcha-onnx](https://github.com/hotroso/captcha-onnx)** — Lightweight Python Captcha OCR via ONNX Runtime (`pip install captcha-onnx`, bundled 1.7 MB CRNN-CTC model).
 - **[photovault](https://github.com/hotroso/photovault)** — Lightweight Nextcloud-compatible self-hosted photo & video backup server in Go with SHA-256 integrity (`pkg.go.dev/github.com/hotroso/photovault`).
 - **[reactphp-device-bridge](https://github.com/hotroso/reactphp-device-bridge)** — PSR-4 Composer library bridging persistent TCP IoT devices and HTTP APIs on ReactPHP.
 - **[document-to-markdown](https://github.com/hotroso/document-to-markdown)** — Packaged local document-to-Markdown pipeline for AI/RAG workflows.
-- **Browser & Web Apps**: [MD Helper](https://mdhelper.github.io) · [Hotroso DevTools](https://hotroso.github.io) · [Âm Lịch Việt Nam](https://amlichvietnam.github.io) · [Hỗ Trợ Bản Đồ](https://hotrobando.github.io) · [Yêu Lịch Sử](https://yeulichsu.github.io) · [Coplay Game](https://coplay-game.github.io) · [Truyện Đọc](https://truyendoc.github.io)
-
----
-
-## Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+- **Live Web Apps**: [MD Helper](https://mdhelper.github.io) · [Hotroso DevTools](https://hotroso.github.io) · [Âm Lịch Việt Nam](https://amlichvietnam.github.io) · [Hỗ Trợ Bản Đồ](https://hotrobando.github.io) · [Yêu Lịch Sử](https://yeulichsu.github.io) · [Coplay Game](https://coplay-game.github.io) · [Truyện Đọc](https://truyendoc.github.io)
