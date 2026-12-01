@@ -45,12 +45,13 @@
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
-**Infrastructure & AI/OCR**
+**Infrastructure, AI & MCP**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes%20%2F%20k3s-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-111827?style=flat-square)
 ![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)
 
 ---
@@ -61,6 +62,7 @@
 
 | Project | Description | Guide | Stack |
 | --- | --- | :---: | --- |
+| **[android-camera-mcp](https://github.com/sinhsac/android-camera-mcp)** | Turn any Android 10+ phone into a private LAN-first remote camera for AI agents via MCP — 15 tools, offline ML Kit OCR/barcodes, phone-side ROI crop, and mDNS discovery. | [Docs](https://sinhsac.github.io/android-camera-mcp/) | Kotlin · CameraX · Python · MCP |
 | **[where-is-my-pdf](https://github.com/sinhsac/where-is-my-pdf)** | Instant 100% offline full-text PDF search engine for Windows (SQLite FTS5, single portable `.exe`). | [Docs](https://sinhsac.github.io/where-is-my-pdf/) | C# · .NET 8 |
 | **[auto-payment](https://github.com/sinhsac/auto-payment)** & **[Android](https://github.com/sinhsac/auto-payment-android)** | Self-hosted, zero-fee automated bank transfer checkout in Nuxt 4 with SSE confirmation and Material 3 Android notification listener. | [Web](https://sinhsac.github.io/auto-payment/) · [Android](https://sinhsac.github.io/auto-payment-android/) | TypeScript · Nuxt 4 · Kotlin |
 | **[immich-life-timeline](https://github.com/sinhsac/immich-life-timeline)** | Turns an Immich photo library into a face-anchored storytelling life-journey video on CPU-only hardware. | [Docs](https://sinhsac.github.io/immich-life-timeline/) | Python · Docker |
