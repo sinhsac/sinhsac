@@ -1,10 +1,11 @@
 <div align="center">
 
-# Hi, I'm Sac (`sinhsac`) 👋
+# Hi, I'm Sac Le (`sinhsac`) 👋
 
 **Full-Stack Engineer specializing in Java Backend — building reliable backend systems, practical web/mobile/desktop apps, and local-first open-source tools.**
 
 [![Docs Portal](https://img.shields.io/badge/Docs_Portal-sinhsac.github.io-2563EB?style=flat-square&logo=githubpages&logoColor=white)](https://sinhsac.github.io/)
+[![Dynamic API Cloud](https://img.shields.io/badge/Dynamic_API_Cloud-hotrogiaiphapso.info-4F46E5?style=flat-square&logo=mongodb&logoColor=white)](https://hotrogiaiphapso.info)
 [![Hotroso Ecosystem](https://img.shields.io/badge/Ecosystem-Hotroso-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://hotroso.github.io)
 [![PyPI - captcha-onnx](https://img.shields.io/pypi/v/captcha-onnx?style=flat-square&label=PyPI%20captcha-onnx)](https://pypi.org/project/captcha-onnx/)
 [![Location](https://img.shields.io/badge/Based%20in-Vietnam-DA251D?style=flat-square)](https://github.com/sinhsac)
@@ -31,6 +32,7 @@
 ![Liquibase](https://img.shields.io/badge/Liquibase-2962FF?style=flat-square&logo=liquibase&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch%20%2F%20Solr-005571?style=flat-square&logo=elasticsearch&logoColor=white)
 
@@ -62,6 +64,7 @@
 
 | Project | Description | Guide | Stack |
 | --- | --- | :---: | --- |
+| **[php-mongo-jwt-api](https://github.com/sinhsac/php-mongo-jwt-api)** | Dynamic REST API Platform & BaaS (Free hosted cloud at **[hotrogiaiphapso.info](https://hotrogiaiphapso.info)**) — JWT Auth, Dynamic CRUD, Headless CMS, Public Analytics, Hosted Forms, Telegram/Webhooks, SMTP/DKIM & 5-layer Anti-DDoS Shield. | [Portal](https://hotrogiaiphapso.info) · [API Docs](https://hotrogiaiphapso.info/docs) | PHP 8 · MongoDB · OpenAPI |
 | **[android-camera-mcp](https://github.com/sinhsac/android-camera-mcp)** | Turn any Android 10+ phone into a private LAN-first remote camera for AI agents via MCP — 15 tools, offline ML Kit OCR/barcodes, phone-side ROI crop, and mDNS discovery. | [Docs](https://sinhsac.github.io/android-camera-mcp/) | Kotlin · CameraX · Python · MCP |
 | **[where-is-my-pdf](https://github.com/sinhsac/where-is-my-pdf)** | Instant 100% offline full-text PDF search engine for Windows (SQLite FTS5, single portable `.exe`). | [Docs](https://sinhsac.github.io/where-is-my-pdf/) | C# · .NET 8 |
 | **[auto-payment](https://github.com/sinhsac/auto-payment)** & **[Android](https://github.com/sinhsac/auto-payment-android)** | Self-hosted, zero-fee automated bank transfer checkout in Nuxt 4 with SSE confirmation and Material 3 Android notification listener. | [Web](https://sinhsac.github.io/auto-payment/) · [Android](https://sinhsac.github.io/auto-payment-android/) | TypeScript · Nuxt 4 · Kotlin |
@@ -71,6 +74,17 @@
 | **[android-cleaner](https://github.com/sinhsac/android-cleaner)** | Rootless SAF cleaner for `Android/data` media folders with live preview and MD5-verified Move-to-SD-Card. | [Docs](https://sinhsac.github.io/android-cleaner/) | Kotlin · Android |
 | **[document-to-markdown](https://github.com/sinhsac/document-to-markdown)** | Local zero-config converter from PDF, images & Excel to AI/RAG-ready Markdown with PaddleOCR & PP-StructureV3. | [Docs](https://sinhsac.github.io/document-to-markdown/) | Python · OCR |
 | **[my-cam-control](https://github.com/sinhsac/my-cam-control)** | EZVIZ & RTSP IP camera LAN discovery, MySQL action queue, and FFmpeg H.264/H.265 timelapse worker. | [Docs](https://sinhsac.github.io/my-cam-control/) | Python · FFmpeg |
+
+### Official Dynamic API SDKs (Client & Server-Side)
+
+Lightweight, automated-release SDKs for integrating **[Dynamic API Platform](https://hotrogiaiphapso.info)** into any stack:
+
+| Language | Repository | Install / Packaging | Runtime |
+| --- | --- | --- | --- |
+| **TypeScript / JS** | **[dynamic-api-sdk](https://github.com/sinhsac/dynamic-api-sdk)** | `npm install github:sinhsac/dynamic-api-sdk` · Browser CDN | Browser · Node 18+ · 0 deps |
+| **PHP** | **[dynamic-api-php](https://github.com/sinhsac/dynamic-api-php)** | Composer VCS · GitHub Releases `.zip`/`.tar.gz` | PHP 8.1+ · Laravel / WP · 0 deps |
+| **Python** | **[dynamic-api-python](https://github.com/sinhsac/dynamic-api-python)** | `pip install git+https://github.com/sinhsac/dynamic-api-python.git` · `.whl` | Python 3.9+ · FastAPI / Django · 0 deps |
+| **Java** | **[dynamic-api-java](https://github.com/sinhsac/dynamic-api-java)** | JitPack (`com.github.sinhsac:dynamic-api-java:v1.0.0`) · Maven / Gradle | Java 11+ · Spring Boot |
 
 ### Public Java & Spring Boot References
 
